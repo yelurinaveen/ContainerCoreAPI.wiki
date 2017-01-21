@@ -11,5 +11,6 @@ We just go through below sections one by one.
 * Containerize Spring REST Service
 * Generate Docker Image from Maven
 * Container Orchestration : Alternatives
+* Docker Swarm & Docker Compose
 * Container Orchestration : Apache Mesos
 * Deploy Docker Containers into Cloud : AWS
