@@ -1,4 +1,4 @@
-Note: This notes is compiled after visiting several articles, tutorials and I tried to compile my understanding in a meaningful way so that a Java programmer can adapt to it easily.Also Audience is expected to know about Virtualization and VMs.
+Note: This notes is compiled after going through several articles, tutorials and I tried to put it in a meaningful way so that a Java programmer can adapt to it easily.Also Audience is expected to know about Virtualization and VMs.
 
 # Container vs VM:
 
