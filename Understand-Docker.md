@@ -1,4 +1,4 @@
-Note: This notes is compiled after going through several articles, tutorials and I tried to put it in a meaningful way so that a Java programmer can adapt to it easily.Also Audience is expected to know about Virtualization and VMs.
+Note: This notes is compiled after going through several articles, tutorials and I tried to put it in a meaningful way so that a Java programmer can adapt to it easily. References to original article are provided along the way. Also Audience is expected to know about Virtualization and VMs.
 
 # Container vs VM:
 
@@ -21,6 +21,12 @@ Simply put together Docker is a utility that can efficiently create, ship, and r
 * it makes it easy for developers to quickly create, ready-to-run containerized applications
 
 * it makes managing and deploying applications much easier
+
+**References:**
+
+http://www.zdnet.com/article/what-is-docker-and-why-is-it-so-darn-popular/
+http://www.infoworld.com/article/3072929/linux/containers-101-linux-containers-and-docker-explained.html
+
 
 
 
